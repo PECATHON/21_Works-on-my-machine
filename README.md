@@ -1,4 +1,3 @@
-Here is the **complete Markdown code** in one single block — ready to paste into a README.md:
 
 ---
 
